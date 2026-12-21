@@ -1,0 +1,5 @@
+# configured for rust-2026 (moss-ui-kiln)
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
